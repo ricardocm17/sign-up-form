@@ -1,3 +1,187 @@
+@font-face {
+    font-family: "Norse Bold";
+    src: url("fonts/Norsebold.otf") format("opentype"); /* Aponta para o arquivo .otf que você baixou */
+    font-weight: bold;
+    font-style: normal;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box; 
+    margin: 0; 
+    padding: 0; 
+}
+
 body {
-    background-color: lightgray;
+    display: flex; 
+    min-height: 100vh; 
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; 
+    background-color: #f9fafb; 
+    color: #1f2937; 
+}
+
+.sidebar {
+    flex: 0 0 38%; 
+    min-height: 100vh;
+    background-image: url("images/plant.avif"); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between; 
+    position: relative; 
+    color: #ffffff; 
+}
+
+.logo-banner {
+    margin-top: 22vh; 
+    background-color: rgba(0, 0, 0, 0.55);
+    padding: 16px 24px; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    gap: 12px; 
+}
+
+.logo-banner img {
+    height: 5.5rem; 
+    width: auto; 
+}
+
+.logo-banner h1 {
+    font-family: "Norse Bold", sans-serif; 
+    font-size: 5rem; 
+    letter-spacing: 2px; 
+    line-height: 1; 
+    font-weight: bold;
+}
+
+.photo-credit {
+    text-align: center;
+    font-size: 0.8rem; 
+    padding: 12px; 
+    color: rgba(255, 255, 255, 0.85); 
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8); 
+}
+
+.photo-credit a {
+    color: #ffffff; 
+    text-decoration: underline; 
+}
+
+.main-content {
+    flex: 1; 
+    display: flex; 
+    flex-direction: column; 
+    justify-content: center; 
+    gap: 28px; 
+}
+
+.intro-text {
+    padding: 0 48px; 
+    max-width: 780px; 
+}
+
+.intro-text p {
+    font-size: 1.25rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 16px; 
+}
+
+.intro-text p:last-child {
+    margin-bottom: 0; 
+}
+
+.form-card {
+    background-color: #ffffff; 
+    padding: 24px 48px 32px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); 
+}
+
+.form-card h2 {
+    font-size: 1.3rem; 
+    margin-bottom: 20px; 
+    color: #111827;
+}
+
+.form-inputs {
+    display: grid; 
+    grid-template-columns: repeat(2, minmax(200px, 300px)); 
+    gap: 18px 48px; 
+}
+
+/* Cada par label + input */
+.input-group {
+    display: flex; 
+    flex-direction: column; 
+    gap: 4px; 
+}
+
+.input-group label {
+    font-size: 0.72rem; 
+    font-weight: 700; 
+    letter-spacing: 0.08em; 
+    color: #374151; 
+}
+
+.input-group input {
+    padding: 8px 10px; 
+    font-size: 0.95rem; 
+    border: 1px solid #E5E7EB; 
+    border-radius: 4px; 
+    outline: none; 
+    transition: border-color 0.15s ease, box-shadow 0.15s ease; 
+}
+
+.input-group input:focus {
+    border-color: #2563eb; 
+    box-shadow: 0 2px 6px rgba(37, 99, 235, 0.2); 
+}
+
+.input-group input:user-invalid {
+    border-color: #dc2626; 
+}
+
+.form-actions {
+    padding: 28px 48px 0; 
+}
+
+.form-actions button[type="submit"] {
+    background-color: #596D48; 
+    color: #ffffff;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 12px 36px; 
+    border: none; 
+    border-radius: 8px; 
+    cursor: pointer; 
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15); 
+    transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.form-actions button[type="submit"]:hover {
+    background-color: #48583a; 
+}
+
+.form-actions button[type="submit"]:active {
+    transform: translateY(1px); 
+}
+
+.login-link {
+    padding: 0 48px; 
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.login-link a {
+    color: #596D48; 
+    font-weight: 700;
+    text-decoration: none; 
+}
+
+.login-link a:hover {
+    text-decoration: underline;
 }
